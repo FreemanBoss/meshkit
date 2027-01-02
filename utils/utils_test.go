@@ -79,7 +79,7 @@ func TestTransformMapKeys(t *testing.T) {
 	}
 }
 
-func TestExtractDomainFromURL(t *testing.T) {
+func TestExtractDomainFromURLPublicSuffixes(t *testing.T) {
 	tests := []struct {
 		location string
 		want     string
